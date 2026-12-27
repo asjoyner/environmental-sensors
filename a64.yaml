@@ -1022,7 +1022,7 @@ binary_sensor:
       inverted: false
      
   - platform: gpio
-    name: "a64_input37"
+    name: "everything_kitchen"
     id: a64_input37
     pin:
       pcf8574: pcf8574_hub_in_3
