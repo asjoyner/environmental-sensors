@@ -714,7 +714,7 @@ sensor:
     accuracy_decimals: 3
     value_type: U_DWORD_R
     filters:
-      - multiply: 0.0005
+      - multiply: 0.001
 
   - platform: modbus_controller
     address: 122
@@ -727,7 +727,7 @@ sensor:
     accuracy_decimals: 1
     value_type: U_DWORD_R
     filters:
-      - multiply: 0.05
+      - multiply: 0.1
 
   - platform: modbus_controller
     address: 142
@@ -739,8 +739,6 @@ sensor:
     state_class: total_increasing
     accuracy_decimals: 1
     value_type: U_DWORD_R
-    filters:
-      - multiply: 0.5
 
   - platform: modbus_controller
     address: 104
@@ -1724,7 +1722,7 @@ sensor:
     accuracy_decimals: 3
     value_type: U_DWORD_R
     filters:
-      - multiply: 0.0005
+      - multiply: 0.001
 
   - platform: modbus_controller
     address: 422
@@ -1737,7 +1735,7 @@ sensor:
     accuracy_decimals: 1
     value_type: U_DWORD_R
     filters:
-      - multiply: 0.05
+      - multiply: 0.1
 
   - platform: modbus_controller
     address: 442
@@ -1749,8 +1747,6 @@ sensor:
     state_class: total_increasing
     accuracy_decimals: 1
     value_type: U_DWORD_R
-    filters:
-      - multiply: 0.5
 
   - platform: modbus_controller
     address: 404
