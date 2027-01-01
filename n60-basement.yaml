@@ -29,6 +29,367 @@ web_server:
   port: 80
 
 prometheus:
+  relabel:
+    block1_voltage:
+      id: block1_l1_voltage
+    block1_frequency:
+      id: block1_l1_frequency
+    block1_temperature:
+      id: block1_l1_temperature
+    block2_voltage:
+      id: block2_l1_voltage
+    block2_frequency:
+      id: block2_l1_frequency
+    block2_temperature:
+      id: block2_l1_temperature
+    block3_voltage:
+      id: block3_l1_voltage
+    block3_frequency:
+      id: block3_l1_frequency
+    block3_temperature:
+      id: block3_l1_temperature
+    block4_voltage:
+      id: block4_l2_voltage
+    block4_frequency:
+      id: block4_l2_frequency
+    block4_temperature:
+      id: block4_l2_temperature
+    block5_voltage:
+      id: block5_l2_voltage
+    block5_frequency:
+      id: block5_l2_frequency
+    block5_temperature:
+      id: block5_l2_temperature
+    block6_voltage:
+      id: block6_l2_voltage
+    block6_frequency:
+      id: block6_l2_frequency
+    block6_temperature:
+      id: block6_l2_temperature
+    ll3_current:
+      id: ll03_l1_current
+    ll3_power:
+      id: ll03_l1_power
+    ll3_energy:
+      id: ll03_l1_energy
+    ll7_current:
+      id: ll07_l1_current
+    ll7_power:
+      id: ll07_l1_power
+    ll7_energy:
+      id: ll07_l1_energy
+    ll11_current:
+      id: ll11_l1_current
+    ll11_power:
+      id: ll11_l1_power
+    ll11_energy:
+      id: ll11_l1_energy
+    ll15_current:
+      id: ll15_l1_current
+    ll15_power:
+      id: ll15_l1_power
+    ll15_energy:
+      id: ll15_l1_energy
+    ll19_current:
+      id: ll19_l1_current
+    ll19_power:
+      id: ll19_l1_power
+    ll19_energy:
+      id: ll19_l1_energy
+    ll23_current:
+      id: ll23_l1_current
+    ll23_power:
+      id: ll23_l1_power
+    ll23_energy:
+      id: ll23_l1_energy
+    ll27_current:
+      id: ll27_l1_current
+    ll27_power:
+      id: ll27_l1_power
+    ll27_energy:
+      id: ll27_l1_energy
+    ll31_current:
+      id: ll31_l1_current
+    ll31_power:
+      id: ll31_l1_power
+    ll31_energy:
+      id: ll31_l1_energy
+    ll35_current:
+      id: ll35_l1_current
+    ll35_power:
+      id: ll35_l1_power
+    ll35_energy:
+      id: ll35_l1_energy
+    ll39_current:
+      id: ll39_l1_current
+    ll39_power:
+      id: ll39_l1_power
+    ll39_energy:
+      id: ll39_l1_energy
+    ll43_current:
+      id: ll43_l1_current
+    ll43_power:
+      id: ll43_l1_power
+    ll43_energy:
+      id: ll43_l1_energy
+    ll47_current:
+      id: ll47_l1_current
+    ll47_power:
+      id: ll47_l1_power
+    ll47_energy:
+      id: ll47_l1_energy
+    ll51_current:
+      id: ll51_l1_current
+    ll51_power:
+      id: ll51_l1_power
+    ll51_energy:
+      id: ll51_l1_energy
+    ll4_current:
+      id: ll04_l1_current
+    ll4_power:
+      id: ll04_l1_power
+    ll4_energy:
+      id: ll04_l1_energy
+    ll8_current:
+      id: ll08_l1_current
+    ll8_power:
+      id: ll08_l1_power
+    ll8_energy:
+      id: ll08_l1_energy
+    ll12_current:
+      id: ll12_l1_current
+    ll12_power:
+      id: ll12_l1_power
+    ll12_energy:
+      id: ll12_l1_energy
+    ll16_current:
+      id: ll16_l1_current
+    ll16_power:
+      id: ll16_l1_power
+    ll16_energy:
+      id: ll16_l1_energy
+    ll20_current:
+      id: ll20_l1_current
+    ll20_power:
+      id: ll20_l1_power
+    ll20_energy:
+      id: ll20_l1_energy
+    ll24_current:
+      id: ll24_l1_current
+    ll24_power:
+      id: ll24_l1_power
+    ll24_energy:
+      id: ll24_l1_energy
+    ll28_current:
+      id: ll28_l1_current
+    ll28_power:
+      id: ll28_l1_power
+    ll28_energy:
+      id: ll28_l1_energy
+    ll32_current:
+      id: ll32_l1_current
+    ll32_power:
+      id: ll32_l1_power
+    ll32_energy:
+      id: ll32_l1_energy
+    ll36_current:
+      id: ll36_l1_current
+    ll36_power:
+      id: ll36_l1_power
+    ll36_energy:
+      id: ll36_l1_energy
+    ll40_current:
+      id: ll40_l1_current
+    ll40_power:
+      id: ll40_l1_power
+    ll40_energy:
+      id: ll40_l1_energy
+    ll44_current:
+      id: ll44_l1_current
+    ll44_power:
+      id: ll44_l1_power
+    ll44_energy:
+      id: ll44_l1_energy
+    ll48_current:
+      id: ll48_l1_current
+    ll48_power:
+      id: ll48_l1_power
+    ll48_energy:
+      id: ll48_l1_energy
+    ll52_current:
+      id: ll52_l1_current
+    ll52_power:
+      id: ll52_l1_power
+    ll52_energy:
+      id: ll52_l1_energy
+    ll1_current:
+      id: ll01_l2_current
+    ll1_power:
+      id: ll01_l2_power
+    ll1_energy:
+      id: ll01_l2_energy
+    ll5_current:
+      id: ll05_l2_current
+    ll5_power:
+      id: ll05_l2_power
+    ll5_energy:
+      id: ll05_l2_energy
+    ll9_current:
+      id: ll09_l2_current
+    ll9_power:
+      id: ll09_l2_power
+    ll9_energy:
+      id: ll09_l2_energy
+    ll13_current:
+      id: ll13_l2_current
+    ll13_power:
+      id: ll13_l2_power
+    ll13_energy:
+      id: ll13_l2_energy
+    ll17_current:
+      id: ll17_l2_current
+    ll17_power:
+      id: ll17_l2_power
+    ll17_energy:
+      id: ll17_l2_energy
+    ll21_current:
+      id: ll21_l2_current
+    ll21_power:
+      id: ll21_l2_power
+    ll21_energy:
+      id: ll21_l2_energy
+    ll25_current:
+      id: ll25_l2_current
+    ll25_power:
+      id: ll25_l2_power
+    ll25_energy:
+      id: ll25_l2_energy
+    ll29_current:
+      id: ll29_l2_current
+    ll29_power:
+      id: ll29_l2_power
+    ll29_energy:
+      id: ll29_l2_energy
+    ll33_current:
+      id: ll33_l2_current
+    ll33_power:
+      id: ll33_l2_power
+    ll33_energy:
+      id: ll33_l2_energy
+    ll37_current:
+      id: ll37_l2_current
+    ll37_power:
+      id: ll37_l2_power
+    ll37_energy:
+      id: ll37_l2_energy
+    ll41_current:
+      id: ll41_l2_current
+    ll41_power:
+      id: ll41_l2_power
+    ll41_energy:
+      id: ll41_l2_energy
+    ll45_current:
+      id: ll45_l2_current
+    ll45_power:
+      id: ll45_l2_power
+    ll45_energy:
+      id: ll45_l2_energy
+    ll49_current:
+      id: ll49_l2_current
+    ll49_power:
+      id: ll49_l2_power
+    ll49_energy:
+      id: ll49_l2_energy
+    ll53_current:
+      id: ll53_l2_current
+    ll53_power:
+      id: ll53_l2_power
+    ll53_energy:
+      id: ll53_l2_energy
+    ll2_current:
+      id: ll02_l2_current
+    ll2_power:
+      id: ll02_l2_power
+    ll2_energy:
+      id: ll02_l2_energy
+    ll6_current:
+      id: ll06_l2_current
+    ll6_power:
+      id: ll06_l2_power
+    ll6_energy:
+      id: ll06_l2_energy
+    ll10_current:
+      id: ll10_l2_current
+    ll10_power:
+      id: ll10_l2_power
+    ll10_energy:
+      id: ll10_l2_energy
+    ll14_current:
+      id: ll14_l2_current
+    ll14_power:
+      id: ll14_l2_power
+    ll14_energy:
+      id: ll14_l2_energy
+    ll18_current:
+      id: ll18_l2_current
+    ll18_power:
+      id: ll18_l2_power
+    ll18_energy:
+      id: ll18_l2_energy
+    ll22_current:
+      id: ll22_l2_current
+    ll22_power:
+      id: ll22_l2_power
+    ll22_energy:
+      id: ll22_l2_energy
+    ll26_current:
+      id: ll26_l2_current
+    ll26_power:
+      id: ll26_l2_power
+    ll26_energy:
+      id: ll26_l2_energy
+    ll30_current:
+      id: ll30_l2_current
+    ll30_power:
+      id: ll30_l2_power
+    ll30_energy:
+      id: ll30_l2_energy
+    ll34_current:
+      id: ll34_l2_current
+    ll34_power:
+      id: ll34_l2_power
+    ll34_energy:
+      id: ll34_l2_energy
+    ll38_current:
+      id: ll38_l2_current
+    ll38_power:
+      id: ll38_l2_power
+    ll38_energy:
+      id: ll38_l2_energy
+    ll42_current:
+      id: ll42_l2_current
+    ll42_power:
+      id: ll42_l2_power
+    ll42_energy:
+      id: ll42_l2_energy
+    ll46_current:
+      id: ll46_l2_current
+    ll46_power:
+      id: ll46_l2_power
+    ll46_energy:
+      id: ll46_l2_energy
+    ll50_current:
+      id: ll50_l2_current
+    ll50_power:
+      id: ll50_l2_power
+    ll50_energy:
+      id: ll50_l2_energy
+    ll54_current:
+      id: ll54_l2_current
+    ll54_power:
+      id: ll54_l2_power
+    ll54_energy:
+      id: ll54_l2_energy
 
 ethernet:
   type: W5500
@@ -309,7 +670,7 @@ sensor:
     address: 100
     register_type: holding
     id: ll3_current
-    name: "LL 3 INDOOR UNIT 1 Current"
+    name: "LL 03 INDOOR UNIT 1 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -322,7 +683,7 @@ sensor:
     address: 120
     register_type: holding
     id: ll3_power
-    name: "LL 3 INDOOR UNIT 1 Power"
+    name: "LL 03 INDOOR UNIT 1 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -335,7 +696,7 @@ sensor:
     address: 140
     register_type: holding
     id: ll3_energy
-    name: "LL 3 INDOOR UNIT 1 Energy"
+    name: "LL 03 INDOOR UNIT 1 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -346,7 +707,7 @@ sensor:
     address: 102
     register_type: holding
     id: ll7_current
-    name: "LL 7 INDOOR UNIT 2 Current"
+    name: "LL 07 INDOOR UNIT 2 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -359,7 +720,7 @@ sensor:
     address: 122
     register_type: holding
     id: ll7_power
-    name: "LL 7 INDOOR UNIT 2 Power"
+    name: "LL 07 INDOOR UNIT 2 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -372,7 +733,7 @@ sensor:
     address: 142
     register_type: holding
     id: ll7_energy
-    name: "LL 7 INDOOR UNIT 2 Energy"
+    name: "LL 07 INDOOR UNIT 2 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -385,7 +746,7 @@ sensor:
     address: 104
     register_type: holding
     id: ll11_current
-    name: "LL 11 INDOOR UNIT 3 Current"
+    name: "LL 11 INDOOR UNIT 3 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -398,7 +759,7 @@ sensor:
     address: 124
     register_type: holding
     id: ll11_power
-    name: "LL 11 INDOOR UNIT 3 Power"
+    name: "LL 11 INDOOR UNIT 3 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -411,7 +772,7 @@ sensor:
     address: 144
     register_type: holding
     id: ll11_energy
-    name: "LL 11 INDOOR UNIT 3 Energy"
+    name: "LL 11 INDOOR UNIT 3 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -424,7 +785,7 @@ sensor:
     address: 106
     register_type: holding
     id: ll15_current
-    name: "LL 15 THEATRE REC 1 Current"
+    name: "LL 15 THEATRE REC 1 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -437,7 +798,7 @@ sensor:
     address: 126
     register_type: holding
     id: ll15_power
-    name: "LL 15 THEATRE REC 1 Power"
+    name: "LL 15 THEATRE REC 1 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -450,7 +811,7 @@ sensor:
     address: 146
     register_type: holding
     id: ll15_energy
-    name: "LL 15 THEATRE REC 1 Energy"
+    name: "LL 15 THEATRE REC 1 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -463,7 +824,7 @@ sensor:
     address: 108
     register_type: holding
     id: ll19_current
-    name: "LL 19 EXERCISE REC 1 Current"
+    name: "LL 19 EXERCISE REC 1 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -476,7 +837,7 @@ sensor:
     address: 128
     register_type: holding
     id: ll19_power
-    name: "LL 19 EXERCISE REC 1 Power"
+    name: "LL 19 EXERCISE REC 1 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -489,7 +850,7 @@ sensor:
     address: 148
     register_type: holding
     id: ll19_energy
-    name: "LL 19 EXERCISE REC 1 Energy"
+    name: "LL 19 EXERCISE REC 1 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -502,7 +863,7 @@ sensor:
     address: 110
     register_type: holding
     id: ll23_current
-    name: "LL 23 EXERCISE REC 2 Current"
+    name: "LL 23 EXERCISE REC 2 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -515,7 +876,7 @@ sensor:
     address: 130
     register_type: holding
     id: ll23_power
-    name: "LL 23 EXERCISE REC 2 Power"
+    name: "LL 23 EXERCISE REC 2 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -528,7 +889,7 @@ sensor:
     address: 150
     register_type: holding
     id: ll23_energy
-    name: "LL 23 EXERCISE REC 2 Energy"
+    name: "LL 23 EXERCISE REC 2 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -541,7 +902,7 @@ sensor:
     address: 112
     register_type: holding
     id: ll27_current
-    name: "LL 27 MICROWAVE Current"
+    name: "LL 27 MICROWAVE (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -554,7 +915,7 @@ sensor:
     address: 132
     register_type: holding
     id: ll27_power
-    name: "LL 27 MICROWAVE Power"
+    name: "LL 27 MICROWAVE (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -567,7 +928,7 @@ sensor:
     address: 152
     register_type: holding
     id: ll27_energy
-    name: "LL 27 MICROWAVE Energy"
+    name: "LL 27 MICROWAVE (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -580,7 +941,7 @@ sensor:
     address: 114
     register_type: holding
     id: ll31_current
-    name: "LL 31 MEDIA 2 Current"
+    name: "LL 31 MEDIA 2 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -593,7 +954,7 @@ sensor:
     address: 134
     register_type: holding
     id: ll31_power
-    name: "LL 31 MEDIA 2 Power"
+    name: "LL 31 MEDIA 2 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -606,7 +967,7 @@ sensor:
     address: 154
     register_type: holding
     id: ll31_energy
-    name: "LL 31 MEDIA 2 Energy"
+    name: "LL 31 MEDIA 2 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -619,7 +980,7 @@ sensor:
     address: 116
     register_type: holding
     id: ll35_current
-    name: "LL 35 HUMIDIFIER & PUMP Current"
+    name: "LL 35 HUMIDIFIER & PUMP (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -632,7 +993,7 @@ sensor:
     address: 136
     register_type: holding
     id: ll35_power
-    name: "LL 35 HUMIDIFIER & PUMP Power"
+    name: "LL 35 HUMIDIFIER & PUMP (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -645,7 +1006,7 @@ sensor:
     address: 156
     register_type: holding
     id: ll35_energy
-    name: "LL 35 HUMIDIFIER & PUMP Energy"
+    name: "LL 35 HUMIDIFIER & PUMP (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -658,7 +1019,7 @@ sensor:
     address: 118
     register_type: holding
     id: ll39_current
-    name: "LL 39 MECH ROOM Current"
+    name: "LL 39 MECH ROOM (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -671,7 +1032,7 @@ sensor:
     address: 138
     register_type: holding
     id: ll39_power
-    name: "LL 39 MECH ROOM Power"
+    name: "LL 39 MECH ROOM (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -684,7 +1045,7 @@ sensor:
     address: 158
     register_type: holding
     id: ll39_energy
-    name: "LL 39 MECH ROOM Energy"
+    name: "LL 39 MECH ROOM (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -697,7 +1058,7 @@ sensor:
     address: 200
     register_type: holding
     id: ll43_current
-    name: "LL 43 BATH 5 REC Current"
+    name: "LL 43 BATH 5 REC (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -710,7 +1071,7 @@ sensor:
     address: 220
     register_type: holding
     id: ll43_power
-    name: "LL 43 BATH 5 REC Power"
+    name: "LL 43 BATH 5 REC (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -723,7 +1084,7 @@ sensor:
     address: 240
     register_type: holding
     id: ll43_energy
-    name: "LL 43 BATH 5 REC Energy"
+    name: "LL 43 BATH 5 REC (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -736,7 +1097,7 @@ sensor:
     address: 202
     register_type: holding
     id: ll47_current
-    name: "LL 47 HALL Current"
+    name: "LL 47 HALL (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -749,7 +1110,7 @@ sensor:
     address: 222
     register_type: holding
     id: ll47_power
-    name: "LL 47 HALL Power"
+    name: "LL 47 HALL (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -762,7 +1123,7 @@ sensor:
     address: 242
     register_type: holding
     id: ll47_energy
-    name: "LL 47 HALL Energy"
+    name: "LL 47 HALL (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -775,7 +1136,7 @@ sensor:
     address: 204
     register_type: holding
     id: ll51_current
-    name: "LL 51 FLEX RM REC Current"
+    name: "LL 51 FLEX RM REC (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -788,7 +1149,7 @@ sensor:
     address: 224
     register_type: holding
     id: ll51_power
-    name: "LL 51 FLEX RM REC Power"
+    name: "LL 51 FLEX RM REC (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -801,7 +1162,7 @@ sensor:
     address: 244
     register_type: holding
     id: ll51_energy
-    name: "LL 51 FLEX RM REC Energy"
+    name: "LL 51 FLEX RM REC (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -814,7 +1175,7 @@ sensor:
     address: 214
     register_type: holding
     id: ll4_current
-    name: "LL 4 PHASE CONVERTER Current"
+    name: "LL 04 PHASE CONVERTER (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -827,7 +1188,7 @@ sensor:
     address: 234
     register_type: holding
     id: ll4_power
-    name: "LL 4 PHASE CONVERTER Power"
+    name: "LL 04 PHASE CONVERTER (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -840,7 +1201,7 @@ sensor:
     address: 254
     register_type: holding
     id: ll4_energy
-    name: "LL 4 PHASE CONVERTER Energy"
+    name: "LL 04 PHASE CONVERTER (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -851,7 +1212,7 @@ sensor:
     address: 216
     register_type: holding
     id: ll8_current
-    name: "LL 8 MECH RM LINE SET 240V Current"
+    name: "LL 08 MECH RM LINE SET 240V (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -864,7 +1225,7 @@ sensor:
     address: 236
     register_type: holding
     id: ll8_power
-    name: "LL 8 MECH RM LINE SET 240V Power"
+    name: "LL 08 MECH RM LINE SET 240V (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -877,7 +1238,7 @@ sensor:
     address: 256
     register_type: holding
     id: ll8_energy
-    name: "LL 8 MECH RM LINE SET 240V Energy"
+    name: "LL 08 MECH RM LINE SET 240V (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -890,7 +1251,7 @@ sensor:
     address: 218
     register_type: holding
     id: ll12_current
-    name: "LL 12 240V EQUIP TOP LEFT MECH RM Current"
+    name: "LL 12 240V EQUIP TOP LEFT MECH RM (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -903,7 +1264,7 @@ sensor:
     address: 238
     register_type: holding
     id: ll12_power
-    name: "LL 12 240V EQUIP TOP LEFT MECH RM Power"
+    name: "LL 12 240V EQUIP TOP LEFT MECH RM (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -916,7 +1277,7 @@ sensor:
     address: 258
     register_type: holding
     id: ll12_energy
-    name: "LL 12 240V EQUIP TOP LEFT MECH RM Energy"
+    name: "LL 12 240V EQUIP TOP LEFT MECH RM (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -929,7 +1290,7 @@ sensor:
     address: 300
     register_type: holding
     id: ll16_current
-    name: "LL 16 MECH RM OVERHEAD REC Current"
+    name: "LL 16 MECH RM OVERHEAD REC (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -942,7 +1303,7 @@ sensor:
     address: 320
     register_type: holding
     id: ll16_power
-    name: "LL 16 MECH RM OVERHEAD REC Power"
+    name: "LL 16 MECH RM OVERHEAD REC (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -955,7 +1316,7 @@ sensor:
     address: 340
     register_type: holding
     id: ll16_energy
-    name: "LL 16 MECH RM OVERHEAD REC Energy"
+    name: "LL 16 MECH RM OVERHEAD REC (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -968,7 +1329,7 @@ sensor:
     address: 302
     register_type: holding
     id: ll20_current
-    name: "LL 20 BOY CAVE COMP REC Current"
+    name: "LL 20 BOY CAVE COMP REC (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -981,7 +1342,7 @@ sensor:
     address: 322
     register_type: holding
     id: ll20_power
-    name: "LL 20 BOY CAVE COMP REC Power"
+    name: "LL 20 BOY CAVE COMP REC (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -994,7 +1355,7 @@ sensor:
     address: 342
     register_type: holding
     id: ll20_energy
-    name: "LL 20 BOY CAVE COMP REC Energy"
+    name: "LL 20 BOY CAVE COMP REC (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1007,7 +1368,7 @@ sensor:
     address: 304
     register_type: holding
     id: ll24_current
-    name: "LL 24 MEDIA 3 Current"
+    name: "LL 24 MEDIA 3 (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1020,7 +1381,7 @@ sensor:
     address: 324
     register_type: holding
     id: ll24_power
-    name: "LL 24 MEDIA 3 Power"
+    name: "LL 24 MEDIA 3 (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1033,7 +1394,7 @@ sensor:
     address: 344
     register_type: holding
     id: ll24_energy
-    name: "LL 24 MEDIA 3 Energy"
+    name: "LL 24 MEDIA 3 (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1046,7 +1407,7 @@ sensor:
     address: 306
     register_type: holding
     id: ll28_current
-    name: "LL 28 MECH RM DATA CAB Current"
+    name: "LL 28 MECH RM DATA CAB (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1059,7 +1420,7 @@ sensor:
     address: 326
     register_type: holding
     id: ll28_power
-    name: "LL 28 MECH RM DATA CAB Power"
+    name: "LL 28 MECH RM DATA CAB (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1072,7 +1433,7 @@ sensor:
     address: 346
     register_type: holding
     id: ll28_energy
-    name: "LL 28 MECH RM DATA CAB Energy"
+    name: "LL 28 MECH RM DATA CAB (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1085,7 +1446,7 @@ sensor:
     address: 308
     register_type: holding
     id: ll32_current
-    name: "LL 32 GYM & MECH LTS Current"
+    name: "LL 32 GYM & MECH LTS (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1098,7 +1459,7 @@ sensor:
     address: 328
     register_type: holding
     id: ll32_power
-    name: "LL 32 GYM & MECH LTS Power"
+    name: "LL 32 GYM & MECH LTS (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1111,7 +1472,7 @@ sensor:
     address: 348
     register_type: holding
     id: ll32_energy
-    name: "LL 32 GYM & MECH LTS Energy"
+    name: "LL 32 GYM & MECH LTS (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1124,7 +1485,7 @@ sensor:
     address: 310
     register_type: holding
     id: ll36_current
-    name: "LL 36 BOY CAVE & THEATER LTS Current"
+    name: "LL 36 BOY CAVE & THEATER LTS (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1137,7 +1498,7 @@ sensor:
     address: 330
     register_type: holding
     id: ll36_power
-    name: "LL 36 BOY CAVE & THEATER LTS Power"
+    name: "LL 36 BOY CAVE & THEATER LTS (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1150,7 +1511,7 @@ sensor:
     address: 350
     register_type: holding
     id: ll36_energy
-    name: "LL 36 BOY CAVE & THEATER LTS Energy"
+    name: "LL 36 BOY CAVE & THEATER LTS (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1163,7 +1524,7 @@ sensor:
     address: 312
     register_type: holding
     id: ll40_current
-    name: "LL 40 EXERCISE Current"
+    name: "LL 40 EXERCISE (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1176,7 +1537,7 @@ sensor:
     address: 332
     register_type: holding
     id: ll40_power
-    name: "LL 40 EXERCISE Power"
+    name: "LL 40 EXERCISE (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1189,7 +1550,7 @@ sensor:
     address: 352
     register_type: holding
     id: ll40_energy
-    name: "LL 40 EXERCISE Energy"
+    name: "LL 40 EXERCISE (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1202,7 +1563,7 @@ sensor:
     address: 314
     register_type: holding
     id: ll44_current
-    name: "LL 44 WELL Current"
+    name: "LL 44 WELL (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1215,7 +1576,7 @@ sensor:
     address: 334
     register_type: holding
     id: ll44_power
-    name: "LL 44 WELL Power"
+    name: "LL 44 WELL (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1228,7 +1589,7 @@ sensor:
     address: 354
     register_type: holding
     id: ll44_energy
-    name: "LL 44 WELL Energy"
+    name: "LL 44 WELL (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1241,7 +1602,7 @@ sensor:
     address: 316
     register_type: holding
     id: ll48_current
-    name: "LL 48 WATER HEATER Current"
+    name: "LL 48 WATER HEATER (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1254,7 +1615,7 @@ sensor:
     address: 336
     register_type: holding
     id: ll48_power
-    name: "LL 48 WATER HEATER Power"
+    name: "LL 48 WATER HEATER (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1267,7 +1628,7 @@ sensor:
     address: 356
     register_type: holding
     id: ll48_energy
-    name: "LL 48 WATER HEATER Energy"
+    name: "LL 48 WATER HEATER (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1280,7 +1641,7 @@ sensor:
     address: 318
     register_type: holding
     id: ll52_current
-    name: "LL 52 220V STEAM HUMIDIFIER Current"
+    name: "LL 52 220V STEAM HUMIDIFIER (L1) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1293,7 +1654,7 @@ sensor:
     address: 338
     register_type: holding
     id: ll52_power
-    name: "LL 52 220V STEAM HUMIDIFIER Power"
+    name: "LL 52 220V STEAM HUMIDIFIER (L1) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1306,7 +1667,7 @@ sensor:
     address: 358
     register_type: holding
     id: ll52_energy
-    name: "LL 52 220V STEAM HUMIDIFIER Energy"
+    name: "LL 52 220V STEAM HUMIDIFIER (L1) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1319,7 +1680,7 @@ sensor:
     address: 400
     register_type: holding
     id: ll1_current
-    name: "LL 1 INDOOR UNIT 1 Current"
+    name: "LL 01 INDOOR UNIT 1 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1332,7 +1693,7 @@ sensor:
     address: 420
     register_type: holding
     id: ll1_power
-    name: "LL 1 INDOOR UNIT 1 Power"
+    name: "LL 01 INDOOR UNIT 1 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1345,7 +1706,7 @@ sensor:
     address: 440
     register_type: holding
     id: ll1_energy
-    name: "LL 1 INDOOR UNIT 1 Energy"
+    name: "LL 01 INDOOR UNIT 1 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1356,7 +1717,7 @@ sensor:
     address: 402
     register_type: holding
     id: ll5_current
-    name: "LL 5 INDOOR UNIT 2 Current"
+    name: "LL 05 INDOOR UNIT 2 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1369,7 +1730,7 @@ sensor:
     address: 422
     register_type: holding
     id: ll5_power
-    name: "LL 5 INDOOR UNIT 2 Power"
+    name: "LL 05 INDOOR UNIT 2 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1382,7 +1743,7 @@ sensor:
     address: 442
     register_type: holding
     id: ll5_energy
-    name: "LL 5 INDOOR UNIT 2 Energy"
+    name: "LL 05 INDOOR UNIT 2 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1395,7 +1756,7 @@ sensor:
     address: 404
     register_type: holding
     id: ll9_current
-    name: "LL 9 INDOOR UNIT 3 Current"
+    name: "LL 09 INDOOR UNIT 3 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1408,7 +1769,7 @@ sensor:
     address: 424
     register_type: holding
     id: ll9_power
-    name: "LL 9 INDOOR UNIT 3 Power"
+    name: "LL 09 INDOOR UNIT 3 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1421,7 +1782,7 @@ sensor:
     address: 444
     register_type: holding
     id: ll9_energy
-    name: "LL 9 INDOOR UNIT 3 Energy"
+    name: "LL 09 INDOOR UNIT 3 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1434,7 +1795,7 @@ sensor:
     address: 406
     register_type: holding
     id: ll13_current
-    name: "LL 13 GYM 3 Current"
+    name: "LL 13 GYM 3 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1447,7 +1808,7 @@ sensor:
     address: 426
     register_type: holding
     id: ll13_power
-    name: "LL 13 GYM 3 Power"
+    name: "LL 13 GYM 3 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1460,7 +1821,7 @@ sensor:
     address: 446
     register_type: holding
     id: ll13_energy
-    name: "LL 13 GYM 3 Energy"
+    name: "LL 13 GYM 3 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1473,7 +1834,7 @@ sensor:
     address: 408
     register_type: holding
     id: ll17_current
-    name: "LL 17 UTILITY REC Current"
+    name: "LL 17 UTILITY REC (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1486,7 +1847,7 @@ sensor:
     address: 428
     register_type: holding
     id: ll17_power
-    name: "LL 17 UTILITY REC Power"
+    name: "LL 17 UTILITY REC (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1499,7 +1860,7 @@ sensor:
     address: 448
     register_type: holding
     id: ll17_energy
-    name: "LL 17 UTILITY REC Energy"
+    name: "LL 17 UTILITY REC (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1512,7 +1873,7 @@ sensor:
     address: 410
     register_type: holding
     id: ll21_current
-    name: "LL 21 THEATER REC 2 Current"
+    name: "LL 21 THEATER REC 2 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1525,7 +1886,7 @@ sensor:
     address: 430
     register_type: holding
     id: ll21_power
-    name: "LL 21 THEATER REC 2 Power"
+    name: "LL 21 THEATER REC 2 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1538,7 +1899,7 @@ sensor:
     address: 450
     register_type: holding
     id: ll21_energy
-    name: "LL 21 THEATER REC 2 Energy"
+    name: "LL 21 THEATER REC 2 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1551,7 +1912,7 @@ sensor:
     address: 412
     register_type: holding
     id: ll25_current
-    name: "LL 25 MEDIA RM 2 Current"
+    name: "LL 25 MEDIA RM 2 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1564,7 +1925,7 @@ sensor:
     address: 432
     register_type: holding
     id: ll25_power
-    name: "LL 25 MEDIA RM 2 Power"
+    name: "LL 25 MEDIA RM 2 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1577,7 +1938,7 @@ sensor:
     address: 452
     register_type: holding
     id: ll25_energy
-    name: "LL 25 MEDIA RM 2 Energy"
+    name: "LL 25 MEDIA RM 2 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1590,7 +1951,7 @@ sensor:
     address: 414
     register_type: holding
     id: ll29_current
-    name: "LL 29 DOWNSTAIRS FRIDGE Current"
+    name: "LL 29 DOWNSTAIRS FRIDGE (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1603,7 +1964,7 @@ sensor:
     address: 434
     register_type: holding
     id: ll29_power
-    name: "LL 29 DOWNSTAIRS FRIDGE Power"
+    name: "LL 29 DOWNSTAIRS FRIDGE (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1616,7 +1977,7 @@ sensor:
     address: 454
     register_type: holding
     id: ll29_energy
-    name: "LL 29 DOWNSTAIRS FRIDGE Energy"
+    name: "LL 29 DOWNSTAIRS FRIDGE (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1629,7 +1990,7 @@ sensor:
     address: 416
     register_type: holding
     id: ll33_current
-    name: "LL 33 MEDIA 1 Current"
+    name: "LL 33 MEDIA 1 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1642,7 +2003,7 @@ sensor:
     address: 436
     register_type: holding
     id: ll33_power
-    name: "LL 33 MEDIA 1 Power"
+    name: "LL 33 MEDIA 1 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1655,7 +2016,7 @@ sensor:
     address: 456
     register_type: holding
     id: ll33_energy
-    name: "LL 33 MEDIA 1 Energy"
+    name: "LL 33 MEDIA 1 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1668,7 +2029,7 @@ sensor:
     address: 418
     register_type: holding
     id: ll37_current
-    name: "LL 37 LAVATORY 2 BIDET Current"
+    name: "LL 37 LAVATORY 2 BIDET (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1681,7 +2042,7 @@ sensor:
     address: 438
     register_type: holding
     id: ll37_power
-    name: "LL 37 LAVATORY 2 BIDET Power"
+    name: "LL 37 LAVATORY 2 BIDET (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1694,7 +2055,7 @@ sensor:
     address: 458
     register_type: holding
     id: ll37_energy
-    name: "LL 37 LAVATORY 2 BIDET Energy"
+    name: "LL 37 LAVATORY 2 BIDET (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1707,7 +2068,7 @@ sensor:
     address: 500
     register_type: holding
     id: ll41_current
-    name: "LL 41 DOWN KIT 1 Current"
+    name: "LL 41 DOWN KIT 1 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1720,7 +2081,7 @@ sensor:
     address: 520
     register_type: holding
     id: ll41_power
-    name: "LL 41 DOWN KIT 1 Power"
+    name: "LL 41 DOWN KIT 1 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1733,7 +2094,7 @@ sensor:
     address: 540
     register_type: holding
     id: ll41_energy
-    name: "LL 41 DOWN KIT 1 Energy"
+    name: "LL 41 DOWN KIT 1 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1746,7 +2107,7 @@ sensor:
     address: 502
     register_type: holding
     id: ll45_current
-    name: "LL 45 BOY CAVE REC 1 Current"
+    name: "LL 45 BOY CAVE REC 1 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1759,7 +2120,7 @@ sensor:
     address: 522
     register_type: holding
     id: ll45_power
-    name: "LL 45 BOY CAVE REC 1 Power"
+    name: "LL 45 BOY CAVE REC 1 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1772,7 +2133,7 @@ sensor:
     address: 542
     register_type: holding
     id: ll45_energy
-    name: "LL 45 BOY CAVE REC 1 Energy"
+    name: "LL 45 BOY CAVE REC 1 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1785,7 +2146,7 @@ sensor:
     address: 504
     register_type: holding
     id: ll49_current
-    name: "LL 49 DOWN LIVING RM LTS Current"
+    name: "LL 49 DOWN LIVING RM LTS (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1798,7 +2159,7 @@ sensor:
     address: 524
     register_type: holding
     id: ll49_power
-    name: "LL 49 DOWN LIVING RM LTS Power"
+    name: "LL 49 DOWN LIVING RM LTS (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1811,7 +2172,7 @@ sensor:
     address: 544
     register_type: holding
     id: ll49_energy
-    name: "LL 49 DOWN LIVING RM LTS Energy"
+    name: "LL 49 DOWN LIVING RM LTS (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1824,7 +2185,7 @@ sensor:
     address: 506
     register_type: holding
     id: ll53_current
-    name: "LL 53 STORAGE KITCHEN & CLOSET LTS Current"
+    name: "LL 53 STORAGE KITCHEN & CLOSET LTS (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1837,7 +2198,7 @@ sensor:
     address: 526
     register_type: holding
     id: ll53_power
-    name: "LL 53 STORAGE KITCHEN & CLOSET LTS Power"
+    name: "LL 53 STORAGE KITCHEN & CLOSET LTS (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1850,7 +2211,7 @@ sensor:
     address: 546
     register_type: holding
     id: ll53_energy
-    name: "LL 53 STORAGE KITCHEN & CLOSET LTS Energy"
+    name: "LL 53 STORAGE KITCHEN & CLOSET LTS (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1863,7 +2224,7 @@ sensor:
     address: 512
     register_type: holding
     id: ll2_current
-    name: "LL 2 PHASE CONVERTER Current"
+    name: "LL 02 PHASE CONVERTER (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1876,7 +2237,7 @@ sensor:
     address: 532
     register_type: holding
     id: ll2_power
-    name: "LL 2 PHASE CONVERTER Power"
+    name: "LL 02 PHASE CONVERTER (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1889,7 +2250,7 @@ sensor:
     address: 552
     register_type: holding
     id: ll2_energy
-    name: "LL 2 PHASE CONVERTER Energy"
+    name: "LL 02 PHASE CONVERTER (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1900,7 +2261,7 @@ sensor:
     address: 514
     register_type: holding
     id: ll6_current
-    name: "LL 6 MECH RM LINE SET 240V Current"
+    name: "LL 06 MECH RM LINE SET 240V (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1913,7 +2274,7 @@ sensor:
     address: 534
     register_type: holding
     id: ll6_power
-    name: "LL 6 MECH RM LINE SET 240V Power"
+    name: "LL 06 MECH RM LINE SET 240V (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1926,7 +2287,7 @@ sensor:
     address: 554
     register_type: holding
     id: ll6_energy
-    name: "LL 6 MECH RM LINE SET 240V Energy"
+    name: "LL 06 MECH RM LINE SET 240V (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1939,7 +2300,7 @@ sensor:
     address: 516
     register_type: holding
     id: ll10_current
-    name: "LL 10 240V EQUIP TOP LEFT MECH RM Current"
+    name: "LL 10 240V EQUIP TOP LEFT MECH RM (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1952,7 +2313,7 @@ sensor:
     address: 536
     register_type: holding
     id: ll10_power
-    name: "LL 10 240V EQUIP TOP LEFT MECH RM Power"
+    name: "LL 10 240V EQUIP TOP LEFT MECH RM (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -1965,7 +2326,7 @@ sensor:
     address: 556
     register_type: holding
     id: ll10_energy
-    name: "LL 10 240V EQUIP TOP LEFT MECH RM Energy"
+    name: "LL 10 240V EQUIP TOP LEFT MECH RM (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -1978,7 +2339,7 @@ sensor:
     address: 518
     register_type: holding
     id: ll14_current
-    name: "LL 14 BATH 5 BIDET Current"
+    name: "LL 14 BATH 5 BIDET (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -1991,7 +2352,7 @@ sensor:
     address: 538
     register_type: holding
     id: ll14_power
-    name: "LL 14 BATH 5 BIDET Power"
+    name: "LL 14 BATH 5 BIDET (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2004,7 +2365,7 @@ sensor:
     address: 558
     register_type: holding
     id: ll14_energy
-    name: "LL 14 BATH 5 BIDET Energy"
+    name: "LL 14 BATH 5 BIDET (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2017,7 +2378,7 @@ sensor:
     address: 600
     register_type: holding
     id: ll18_current
-    name: "LL 18 THEATER REC 4 Current"
+    name: "LL 18 THEATER REC 4 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2030,7 +2391,7 @@ sensor:
     address: 620
     register_type: holding
     id: ll18_power
-    name: "LL 18 THEATER REC 4 Power"
+    name: "LL 18 THEATER REC 4 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2043,7 +2404,7 @@ sensor:
     address: 640
     register_type: holding
     id: ll18_energy
-    name: "LL 18 THEATER REC 4 Energy"
+    name: "LL 18 THEATER REC 4 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2056,7 +2417,7 @@ sensor:
     address: 602
     register_type: holding
     id: ll22_current
-    name: "LL 22 BATH 5 HEAT Current"
+    name: "LL 22 BATH 5 HEAT (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2069,7 +2430,7 @@ sensor:
     address: 622
     register_type: holding
     id: ll22_power
-    name: "LL 22 BATH 5 HEAT Power"
+    name: "LL 22 BATH 5 HEAT (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2082,7 +2443,7 @@ sensor:
     address: 642
     register_type: holding
     id: ll22_energy
-    name: "LL 22 BATH 5 HEAT Energy"
+    name: "LL 22 BATH 5 HEAT (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2095,7 +2456,7 @@ sensor:
     address: 604
     register_type: holding
     id: ll26_current
-    name: "LL 26 DOWN KIT 2 Current"
+    name: "LL 26 DOWN KIT 2 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2108,7 +2469,7 @@ sensor:
     address: 624
     register_type: holding
     id: ll26_power
-    name: "LL 26 DOWN KIT 2 Power"
+    name: "LL 26 DOWN KIT 2 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2121,7 +2482,7 @@ sensor:
     address: 644
     register_type: holding
     id: ll26_energy
-    name: "LL 26 DOWN KIT 2 Energy"
+    name: "LL 26 DOWN KIT 2 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2134,7 +2495,7 @@ sensor:
     address: 606
     register_type: holding
     id: ll30_current
-    name: "LL 30 LAVATORY 2 REC Current"
+    name: "LL 30 LAVATORY 2 REC (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2147,7 +2508,7 @@ sensor:
     address: 626
     register_type: holding
     id: ll30_power
-    name: "LL 30 LAVATORY 2 REC Power"
+    name: "LL 30 LAVATORY 2 REC (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2160,7 +2521,7 @@ sensor:
     address: 646
     register_type: holding
     id: ll30_energy
-    name: "LL 30 LAVATORY 2 REC Energy"
+    name: "LL 30 LAVATORY 2 REC (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2173,7 +2534,7 @@ sensor:
     address: 608
     register_type: holding
     id: ll34_current
-    name: "LL 34 BOY CAVE REC 2 Current"
+    name: "LL 34 BOY CAVE REC 2 (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2186,7 +2547,7 @@ sensor:
     address: 628
     register_type: holding
     id: ll34_power
-    name: "LL 34 BOY CAVE REC 2 Power"
+    name: "LL 34 BOY CAVE REC 2 (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2199,7 +2560,7 @@ sensor:
     address: 648
     register_type: holding
     id: ll34_energy
-    name: "LL 34 BOY CAVE REC 2 Energy"
+    name: "LL 34 BOY CAVE REC 2 (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2212,7 +2573,7 @@ sensor:
     address: 610
     register_type: holding
     id: ll38_current
-    name: "LL 38 FLEX RM & BATH LTS Current"
+    name: "LL 38 FLEX RM & BATH LTS (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2225,7 +2586,7 @@ sensor:
     address: 630
     register_type: holding
     id: ll38_power
-    name: "LL 38 FLEX RM & BATH LTS Power"
+    name: "LL 38 FLEX RM & BATH LTS (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2238,7 +2599,7 @@ sensor:
     address: 650
     register_type: holding
     id: ll38_energy
-    name: "LL 38 FLEX RM & BATH LTS Energy"
+    name: "LL 38 FLEX RM & BATH LTS (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2251,7 +2612,7 @@ sensor:
     address: 612
     register_type: holding
     id: ll42_current
-    name: "LL 42 MASTER JACUZZI Current"
+    name: "LL 42 MASTER JACUZZI (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2264,7 +2625,7 @@ sensor:
     address: 632
     register_type: holding
     id: ll42_power
-    name: "LL 42 MASTER JACUZZI Power"
+    name: "LL 42 MASTER JACUZZI (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2277,7 +2638,7 @@ sensor:
     address: 652
     register_type: holding
     id: ll42_energy
-    name: "LL 42 MASTER JACUZZI Energy"
+    name: "LL 42 MASTER JACUZZI (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2290,7 +2651,7 @@ sensor:
     address: 614
     register_type: holding
     id: ll46_current
-    name: "LL 46 WELL Current"
+    name: "LL 46 WELL (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2303,7 +2664,7 @@ sensor:
     address: 634
     register_type: holding
     id: ll46_power
-    name: "LL 46 WELL Power"
+    name: "LL 46 WELL (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2316,7 +2677,7 @@ sensor:
     address: 654
     register_type: holding
     id: ll46_energy
-    name: "LL 46 WELL Energy"
+    name: "LL 46 WELL (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2329,7 +2690,7 @@ sensor:
     address: 616
     register_type: holding
     id: ll50_current
-    name: "LL 50 WATER HEATER Current"
+    name: "LL 50 WATER HEATER (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2342,7 +2703,7 @@ sensor:
     address: 636
     register_type: holding
     id: ll50_power
-    name: "LL 50 WATER HEATER Power"
+    name: "LL 50 WATER HEATER (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2355,7 +2716,7 @@ sensor:
     address: 656
     register_type: holding
     id: ll50_energy
-    name: "LL 50 WATER HEATER Energy"
+    name: "LL 50 WATER HEATER (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing
@@ -2368,7 +2729,7 @@ sensor:
     address: 618
     register_type: holding
     id: ll54_current
-    name: "LL 54 220V STEAM HUMIDIFIER Current"
+    name: "LL 54 220V STEAM HUMIDIFIER (L2) Current"
     unit_of_measurement: "A"
     device_class: current
     state_class: measurement
@@ -2381,7 +2742,7 @@ sensor:
     address: 638
     register_type: holding
     id: ll54_power
-    name: "LL 54 220V STEAM HUMIDIFIER Power"
+    name: "LL 54 220V STEAM HUMIDIFIER (L2) Power"
     unit_of_measurement: "W"
     device_class: power
     state_class: measurement
@@ -2394,7 +2755,7 @@ sensor:
     address: 658
     register_type: holding
     id: ll54_energy
-    name: "LL 54 220V STEAM HUMIDIFIER Energy"
+    name: "LL 54 220V STEAM HUMIDIFIER (L2) Energy"
     unit_of_measurement: "kWh"
     device_class: energy
     state_class: total_increasing

@@ -38,8 +38,7 @@ ota:
 web_server:
   port: 80
 
-prometheus:
-
+{prometheus}
 ethernet:
   type: W5500
   clk_pin: GPIO42
@@ -112,6 +111,15 @@ for b in range(1, 7):
     out += [sensor(b*100+62, f'block{b}_voltage', f'Block {b} {leg} Voltage', 'V', 'voltage', 1, 'U_WORD', 0.01),
             sensor(b*100+63, f'block{b}_frequency', f'Block {b} {leg} Frequency', 'Hz', 'frequency', 2, 'U_WORD', 0.01),
             sensor(b*100+64, f'block{b}_temperature', f'Block {b} Temperature', '°C', 'temperature', 1, 'FP32_R')]
+# Names keep the panel directory's labels verbatim (they match the breaker finder and
+# the panel), with the LL position zero-padded so the list sorts down the panel, and
+# the leg. Prometheus gets fixed ids (ll03_l1_current, block1_l1_voltage) through
+# `relabel`, so renaming a circuit later changes the name label but not the series.
+relabel = {}
+for b in range(1, 7):
+    leg = 'l1' if b < 4 else 'l2'
+    for kind in ('voltage', 'frequency', 'temperature'):
+        relabel[f'block{b}_{kind}'] = f'block{b}_{leg}_{kind}'
 seen = set()
 for r in csv.DictReader(open(here/'ll-channels.tsv'), delimiter='\t'):
     ct, pos = int(r['n60_ch']), int(r['LL_pos'])
@@ -120,9 +128,13 @@ for r in csv.DictReader(open(here/'ll-channels.tsv'), delimiter='\t'):
     assert b == int(r['block']) and leg == r['voltage'] and ct not in seen and (pos % 4 in (3, 0)) == (leg == 'L1'), r
     seen.add(ct)
     k = {'ZHT360 2000:1': 1, 'DL-CT03CL 1000:1 300cm': 0.5}[r['ct']]
-    name = f"LL {pos} {r['circuit'].split(' (2P')[0]}"
+    name = f"LL {pos:02d} {r['circuit'].split(' (2P')[0]} ({leg})"
+    for kind in ('current', 'power', 'energy'):
+        relabel[f'll{pos}_{kind}'] = f'll{pos:02d}_{leg.lower()}_{kind}'
     out += [sensor(b*100+2*i, f'll{pos}_current', name+' Current', 'A', 'current', 3, 'U_DWORD_R', round(0.001*k, 6)),
             sensor(b*100+20+2*i, f'll{pos}_power', name+' Power', 'W', 'power', 1, 'U_DWORD_R', round(0.1*k, 6)),
             sensor(b*100+40+2*i, f'll{pos}_energy', name+' Energy', 'kWh', 'energy', 1, 'U_DWORD_R', k, 'total_increasing')]
 assert len(seen) == 54
+prom = 'prometheus:\n  relabel:\n' + ''.join(f'    {k}:\n      id: {v}\n' for k, v in relabel.items())
+out[0] = out[0].replace('{prometheus}', prom)
 (here.parent/'n60-basement.yaml').write_text('\n'.join(out))
