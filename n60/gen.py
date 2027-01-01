@@ -104,6 +104,9 @@ def sensor(addr, sid, name, unit, cls, dec, vt, mult=None, state='measurement'):
     accuracy_decimals: {dec}
     value_type: {vt}
 '''
+    # Off by default in Home Assistant to keep its database small; Prometheus gets everything.
+    if cls in ('current', 'frequency', 'temperature'):
+        s += '    disabled_by_default: true\n'
     return s + (f'    filters:\n      - multiply: {mult:g}\n' if mult not in (None, 1) else '')
 out = [HEAD]
 for b in range(1, 7):
